@@ -6,18 +6,18 @@
     "usgs_parameter": "00065"
   },
   "source": "USGS IV site=02492360 parameter=00065",
-  "valid_time_utc": "2026-11-28T22:00:00+00:00",
+  "valid_time_utc": "2026-11-29T02:00:00+00:00",
   "current_state": {
-    "valid_time_utc": "2026-11-28T22:00:00+00:00",
-    "current_stage_ft": 6.32,
-    "stage_ft": 6.32,
+    "valid_time_utc": "2026-11-29T02:00:00+00:00",
+    "current_stage_ft": 6.28,
+    "stage_ft": 6.28,
     "h0_stage_ft": 5.88,
-    "rise_so_far_ft": 0.44,
-    "elapsed_hr_since_rise_start": 85.0,
-    "r1_ft_per_hr": 0.0,
+    "rise_so_far_ft": 0.4,
+    "elapsed_hr_since_rise_start": 89.0,
+    "r1_ft_per_hr": -0.01,
     "r3_ft_per_hr": -0.01,
-    "r6_ft_per_hr": -0.012,
-    "momentum_r1_minus_r3": 0.01,
+    "r6_ft_per_hr": -0.008,
+    "momentum_r1_minus_r3": 0.0,
     "max_r1_so_far_ft_per_hr": 0.2,
     "max_r3_so_far_ft_per_hr": 0.18,
     "max_r6_so_far_ft_per_hr": 0.153,
@@ -26,12 +26,12 @@
     "rise_start_time_utc": "2026-11-25T09:00:00+00:00"
   },
   "analog_forecast": {
-    "most_likely_crest_ft": 15.49,
-    "analog_min_ft": 13.33,
-    "analog_max_ft": 17.47,
-    "median_top_analog_ft": 14.19,
-    "p75_top_analog_ft": 16.95,
-    "p90_top_analog_ft": 17.37,
+    "most_likely_crest_ft": 15.45,
+    "analog_min_ft": 13.44,
+    "analog_max_ft": 17.43,
+    "median_top_analog_ft": 14.15,
+    "p75_top_analog_ft": 16.91,
+    "p90_top_analog_ft": 17.33,
     "num_analogs": 7,
     "top_analogs": [
       {
@@ -48,8 +48,8 @@
         "elapsed_hr_since_rise_start": 64.0,
         "observed_crest_ft": 16.55,
         "analog_remaining_rise_ft": 10.27,
-        "projected_crest_ft": 16.59,
-        "score": 3.824
+        "projected_crest_ft": 16.55,
+        "score": 4.119
       },
       {
         "event_id": "20210505_1554",
@@ -65,8 +65,8 @@
         "elapsed_hr_since_rise_start": 54.0,
         "observed_crest_ft": 15.52,
         "analog_remaining_rise_ft": 7.74,
-        "projected_crest_ft": 14.06,
-        "score": 5.268
+        "projected_crest_ft": 14.02,
+        "score": 5.613
       },
       {
         "event_id": "20210721_1623",
@@ -82,8 +82,8 @@
         "elapsed_hr_since_rise_start": 47.0,
         "observed_crest_ft": 16.21,
         "analog_remaining_rise_ft": 7.53,
-        "projected_crest_ft": 13.85,
-        "score": 6.418
+        "projected_crest_ft": 13.8,
+        "score": 6.851
       },
       {
         "event_id": "20210410_1948",
@@ -99,8 +99,8 @@
         "elapsed_hr_since_rise_start": 45.0,
         "observed_crest_ft": 19.46,
         "analog_remaining_rise_ft": 11.15,
-        "projected_crest_ft": 17.47,
-        "score": 6.529
+        "projected_crest_ft": 17.43,
+        "score": 6.963
       },
       {
         "event_id": "20130225_1748",
@@ -116,25 +116,25 @@
         "elapsed_hr_since_rise_start": 47.0,
         "observed_crest_ft": 17.48,
         "analog_remaining_rise_ft": 7.87,
-        "projected_crest_ft": 14.19,
-        "score": 7.347
+        "projected_crest_ft": 14.15,
+        "score": 7.78
       },
       {
         "event_id": "20170605_1714",
-        "snapshot_datetime": "2017-06-03 23:00:00+00:00",
-        "stage_ft": 10.13,
+        "snapshot_datetime": "2017-06-03 22:00:00+00:00",
+        "stage_ft": 9.98,
         "h0_stage_ft": 10.75,
-        "r1_ft_per_hr": 0.148,
-        "r3_ft_per_hr": 0.116,
-        "r6_ft_per_hr": 0.093,
-        "max_r3_so_far_ft_per_hr": 0.116,
-        "max_r6_so_far_ft_per_hr": 0.093,
-        "momentum_r1_minus_r3": 0.032,
-        "elapsed_hr_since_rise_start": 39.0,
+        "r1_ft_per_hr": 0.098,
+        "r3_ft_per_hr": 0.092,
+        "r6_ft_per_hr": 0.078,
+        "max_r3_so_far_ft_per_hr": 0.092,
+        "max_r6_so_far_ft_per_hr": 0.078,
+        "momentum_r1_minus_r3": 0.005,
+        "elapsed_hr_since_rise_start": 38.0,
         "observed_crest_ft": 17.12,
-        "analog_remaining_rise_ft": 7.01,
-        "projected_crest_ft": 13.33,
-        "score": 9.425
+        "analog_remaining_rise_ft": 7.16,
+        "projected_crest_ft": 13.44,
+        "score": 9.761
       },
       {
         "event_id": "20110905_1737",
@@ -150,8 +150,8 @@
         "elapsed_hr_since_rise_start": 0.0,
         "observed_crest_ft": 17.37,
         "analog_remaining_rise_ft": 10.99,
-        "projected_crest_ft": 17.31,
-        "score": 9.439
+        "projected_crest_ft": 17.27,
+        "score": 9.788
       }
     ]
   },
@@ -160,15 +160,15 @@
     "reason": "hydrograph_state=FALLING_OR_RECESSION; regression disabled outside active rise",
     "raw_regression_crest_ft": null,
     "attenuation_factor": null,
-    "projected_crest_ft": 6.32
+    "projected_crest_ft": 6.28
   },
   "v3_decision": {
-    "decision_crest_ft": 6.32,
+    "decision_crest_ft": 6.28,
     "decision_method": "FALLING_OR_RECESSION_HYDROGRAPH_BASELINE",
     "confidence": "HIGH",
     "confidence_reason": "hydrograph_state=FALLING_OR_RECESSION; analog crest guidance suppressed because no active rise signal is present; decision held to current hydrograph/stage-floor baseline",
     "v3_floor_remaining_ft": 0.0,
-    "v3_floor_crest_ft": 6.32,
+    "v3_floor_crest_ft": 6.28,
     "v3_floor_reason": "late-event weak 6-hr rise taper",
     "v3_major_potential_flag": false,
     "v3_major_potential_reason": "no V3 major-potential trigger",
@@ -180,29 +180,13 @@
     "near_crest_taper_reason": "near-crest taper not eligible below 16 ft"
   },
   "headline": {
-    "decision_crest_ft": 6.32,
-    "most_likely_crest_ft": 15.49,
+    "decision_crest_ft": 6.28,
+    "most_likely_crest_ft": 15.45,
     "crest_category": "below flood stage",
     "confidence": "HIGH",
     "method": "FALLING_OR_RECESSION_HYDROGRAPH_BASELINE"
   },
   "recent_hourly_stage": [
-    {
-      "datetime_utc": "2026-11-28 11:00:00+00:00",
-      "stage_ft": 6.47
-    },
-    {
-      "datetime_utc": "2026-11-28 12:00:00+00:00",
-      "stage_ft": 6.45
-    },
-    {
-      "datetime_utc": "2026-11-28 13:00:00+00:00",
-      "stage_ft": 6.43
-    },
-    {
-      "datetime_utc": "2026-11-28 14:00:00+00:00",
-      "stage_ft": 6.42
-    },
     {
       "datetime_utc": "2026-11-28 15:00:00+00:00",
       "stage_ft": 6.4
@@ -234,6 +218,22 @@
     {
       "datetime_utc": "2026-11-28 22:00:00+00:00",
       "stage_ft": 6.32
+    },
+    {
+      "datetime_utc": "2026-11-28 23:00:00+00:00",
+      "stage_ft": 6.31
+    },
+    {
+      "datetime_utc": "2026-11-29 00:00:00+00:00",
+      "stage_ft": 6.3
+    },
+    {
+      "datetime_utc": "2026-11-29 01:00:00+00:00",
+      "stage_ft": 6.29
+    },
+    {
+      "datetime_utc": "2026-11-29 02:00:00+00:00",
+      "stage_ft": 6.28
     }
   ],
   "notes": [
