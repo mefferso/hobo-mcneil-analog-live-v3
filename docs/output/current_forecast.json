@@ -6,173 +6,173 @@
     "usgs_parameter": "00065"
   },
   "source": "USGS IV site=02492360 parameter=00065",
-  "valid_time_utc": "2026-12-08T04:00:00+00:00",
+  "valid_time_utc": "2026-12-08T16:00:00+00:00",
   "current_state": {
-    "valid_time_utc": "2026-12-08T04:00:00+00:00",
-    "current_stage_ft": 7.37,
-    "stage_ft": 7.37,
-    "h0_stage_ft": 6.13,
-    "rise_so_far_ft": 1.24,
-    "elapsed_hr_since_rise_start": 95.0,
-    "r1_ft_per_hr": -0.02,
-    "r3_ft_per_hr": -0.01,
-    "r6_ft_per_hr": 0.008,
-    "momentum_r1_minus_r3": -0.01,
-    "max_r1_so_far_ft_per_hr": 0.54,
-    "max_r3_so_far_ft_per_hr": 0.473,
-    "max_r6_so_far_ft_per_hr": 0.358,
-    "max_accel_3hr_so_far": 0.11,
-    "hydrograph_state": "WEAK_OR_UNCLEAR_RISE",
-    "rise_start_time_utc": "2026-12-04T05:00:00+00:00"
+    "valid_time_utc": "2026-12-08T16:00:00+00:00",
+    "current_stage_ft": 7.05,
+    "stage_ft": 7.05,
+    "h0_stage_ft": 7.05,
+    "rise_so_far_ft": 0.0,
+    "elapsed_hr_since_rise_start": 0.0,
+    "r1_ft_per_hr": -0.03,
+    "r3_ft_per_hr": -0.027,
+    "r6_ft_per_hr": -0.028,
+    "momentum_r1_minus_r3": -0.003,
+    "max_r1_so_far_ft_per_hr": 0.0,
+    "max_r3_so_far_ft_per_hr": 0.0,
+    "max_r6_so_far_ft_per_hr": 0.0,
+    "max_accel_3hr_so_far": 0.0,
+    "hydrograph_state": "LOW_FLAT_FALLING",
+    "rise_start_time_utc": "2026-12-08T16:00:00+00:00"
   },
   "analog_forecast": {
-    "most_likely_crest_ft": 16.31,
-    "analog_min_ft": 14.53,
-    "analog_max_ft": 18.52,
-    "median_top_analog_ft": 15.24,
-    "p75_top_analog_ft": 17.72,
-    "p90_top_analog_ft": 18.2,
+    "most_likely_crest_ft": 17.07,
+    "analog_min_ft": 15.12,
+    "analog_max_ft": 19.58,
+    "median_top_analog_ft": 16.37,
+    "p75_top_analog_ft": 18.48,
+    "p90_top_analog_ft": 19.08,
     "num_analogs": 7,
     "top_analogs": [
       {
         "event_id": "20240109_1655",
-        "snapshot_datetime": "2024-01-09 00:00:00+00:00",
-        "stage_ft": 6.46,
+        "snapshot_datetime": "2024-01-06 15:00:00+00:00",
+        "stage_ft": 7.24,
         "h0_stage_ft": 6.88,
-        "r1_ft_per_hr": 0.178,
-        "r3_ft_per_hr": 0.109,
-        "r6_ft_per_hr": 0.048,
-        "max_r3_so_far_ft_per_hr": 0.109,
-        "max_r6_so_far_ft_per_hr": 0.048,
-        "momentum_r1_minus_r3": 0.068,
-        "elapsed_hr_since_rise_start": 65.0,
-        "observed_crest_ft": 16.55,
-        "analog_remaining_rise_ft": 10.09,
-        "projected_crest_ft": 17.46,
-        "score": 6.974
-      },
-      {
-        "event_id": "20210505_1554",
-        "snapshot_datetime": "2021-05-04 23:00:00+00:00",
-        "stage_ft": 7.79,
-        "h0_stage_ft": 7.63,
-        "r1_ft_per_hr": -0.03,
-        "r3_ft_per_hr": -0.033,
-        "r6_ft_per_hr": -0.034,
+        "r1_ft_per_hr": -0.05,
+        "r3_ft_per_hr": -0.045,
+        "r6_ft_per_hr": -0.015,
         "max_r3_so_far_ft_per_hr": 0.0,
         "max_r6_so_far_ft_per_hr": 0.0,
-        "momentum_r1_minus_r3": 0.002,
-        "elapsed_hr_since_rise_start": 54.0,
-        "observed_crest_ft": 15.52,
-        "analog_remaining_rise_ft": 7.74,
-        "projected_crest_ft": 15.11,
-        "score": 7.29
-      },
-      {
-        "event_id": "20210410_1948",
-        "snapshot_datetime": "2021-04-10 07:00:00+00:00",
-        "stage_ft": 8.33,
-        "h0_stage_ft": 7.56,
-        "r1_ft_per_hr": 0.098,
-        "r3_ft_per_hr": -0.002,
-        "r6_ft_per_hr": -0.031,
-        "max_r3_so_far_ft_per_hr": 0.0,
-        "max_r6_so_far_ft_per_hr": 0.0,
-        "momentum_r1_minus_r3": 0.099,
-        "elapsed_hr_since_rise_start": 45.0,
-        "observed_crest_ft": 19.46,
-        "analog_remaining_rise_ft": 11.15,
-        "projected_crest_ft": 18.52,
-        "score": 8.044
-      },
-      {
-        "event_id": "20210721_1623",
-        "snapshot_datetime": "2021-07-20 07:00:00+00:00",
-        "stage_ft": 8.82,
-        "h0_stage_ft": 8.21,
-        "r1_ft_per_hr": 0.115,
-        "r3_ft_per_hr": 0.035,
-        "r6_ft_per_hr": -0.022,
-        "max_r3_so_far_ft_per_hr": 0.035,
-        "max_r6_so_far_ft_per_hr": 0.0,
-        "momentum_r1_minus_r3": 0.08,
-        "elapsed_hr_since_rise_start": 48.0,
-        "observed_crest_ft": 16.21,
-        "analog_remaining_rise_ft": 7.41,
-        "projected_crest_ft": 14.78,
-        "score": 8.356
-      },
-      {
-        "event_id": "20130225_1748",
-        "snapshot_datetime": "2013-02-25 07:00:00+00:00",
-        "stage_ft": 9.61,
-        "h0_stage_ft": 8.88,
-        "r1_ft_per_hr": 0.075,
-        "r3_ft_per_hr": 0.008,
-        "r6_ft_per_hr": -0.035,
-        "max_r3_so_far_ft_per_hr": 0.008,
-        "max_r6_so_far_ft_per_hr": 0.0,
-        "momentum_r1_minus_r3": 0.067,
-        "elapsed_hr_since_rise_start": 47.0,
-        "observed_crest_ft": 17.48,
-        "analog_remaining_rise_ft": 7.87,
-        "projected_crest_ft": 15.24,
-        "score": 9.026
-      },
-      {
-        "event_id": "20090328_1915",
-        "snapshot_datetime": "2009-03-26 22:00:00+00:00",
-        "stage_ft": 8.54,
-        "h0_stage_ft": 7.14,
-        "r1_ft_per_hr": 0.07,
-        "r3_ft_per_hr": 0.073,
-        "r6_ft_per_hr": 0.131,
-        "max_r3_so_far_ft_per_hr": 0.073,
-        "max_r6_so_far_ft_per_hr": 0.131,
-        "momentum_r1_minus_r3": -0.003,
+        "momentum_r1_minus_r3": -0.005,
         "elapsed_hr_since_rise_start": 8.0,
-        "observed_crest_ft": 19.15,
-        "analog_remaining_rise_ft": 10.61,
-        "projected_crest_ft": 17.98,
-        "score": 11.166
+        "observed_crest_ft": 16.55,
+        "analog_remaining_rise_ft": 9.32,
+        "projected_crest_ft": 16.37,
+        "score": 1.193
       },
       {
-        "event_id": "20170605_1714",
-        "snapshot_datetime": "2017-06-03 22:00:00+00:00",
-        "stage_ft": 9.98,
-        "h0_stage_ft": 10.75,
-        "r1_ft_per_hr": 0.098,
-        "r3_ft_per_hr": 0.092,
-        "r6_ft_per_hr": 0.078,
-        "max_r3_so_far_ft_per_hr": 0.092,
-        "max_r6_so_far_ft_per_hr": 0.078,
-        "momentum_r1_minus_r3": 0.005,
-        "elapsed_hr_since_rise_start": 38.0,
-        "observed_crest_ft": 17.12,
-        "analog_remaining_rise_ft": 7.16,
-        "projected_crest_ft": 14.53,
-        "score": 11.309
+        "event_id": "20181229_1972",
+        "snapshot_datetime": "2018-12-27 22:00:00+00:00",
+        "stage_ft": 7.19,
+        "h0_stage_ft": 7.19,
+        "r1_ft_per_hr": 0.255,
+        "r3_ft_per_hr": 0.107,
+        "r6_ft_per_hr": 0.058,
+        "max_r3_so_far_ft_per_hr": 0.107,
+        "max_r6_so_far_ft_per_hr": 0.058,
+        "momentum_r1_minus_r3": 0.147,
+        "elapsed_hr_since_rise_start": 0.0,
+        "observed_crest_ft": 19.7,
+        "analog_remaining_rise_ft": 12.53,
+        "projected_crest_ft": 19.58,
+        "score": 2.137
+      },
+      {
+        "event_id": "20160224_1871",
+        "snapshot_datetime": "2016-02-23 22:00:00+00:00",
+        "stage_ft": 7.0,
+        "h0_stage_ft": 7.0,
+        "r1_ft_per_hr": 0.26,
+        "r3_ft_per_hr": 0.134,
+        "r6_ft_per_hr": 0.068,
+        "max_r3_so_far_ft_per_hr": 0.134,
+        "max_r6_so_far_ft_per_hr": 0.068,
+        "momentum_r1_minus_r3": 0.126,
+        "elapsed_hr_since_rise_start": 0.0,
+        "observed_crest_ft": 18.7,
+        "analog_remaining_rise_ft": 11.71,
+        "projected_crest_ft": 18.76,
+        "score": 2.207
+      },
+      {
+        "event_id": "20200104_1598",
+        "snapshot_datetime": "2020-01-02 12:00:00+00:00",
+        "stage_ft": 6.88,
+        "h0_stage_ft": 6.88,
+        "r1_ft_per_hr": 0.295,
+        "r3_ft_per_hr": 0.159,
+        "r6_ft_per_hr": 0.082,
+        "max_r3_so_far_ft_per_hr": 0.159,
+        "max_r6_so_far_ft_per_hr": 0.082,
+        "momentum_r1_minus_r3": 0.136,
+        "elapsed_hr_since_rise_start": 0.0,
+        "observed_crest_ft": 15.97,
+        "analog_remaining_rise_ft": 9.1,
+        "projected_crest_ft": 16.15,
+        "score": 2.62
+      },
+      {
+        "event_id": "20071023_1512",
+        "snapshot_datetime": "2007-10-22 23:00:00+00:00",
+        "stage_ft": 6.62,
+        "h0_stage_ft": 6.62,
+        "r1_ft_per_hr": 0.263,
+        "r3_ft_per_hr": 0.113,
+        "r6_ft_per_hr": 0.086,
+        "max_r3_so_far_ft_per_hr": 0.113,
+        "max_r6_so_far_ft_per_hr": 0.086,
+        "momentum_r1_minus_r3": 0.15,
+        "elapsed_hr_since_rise_start": 0.0,
+        "observed_crest_ft": 15.11,
+        "analog_remaining_rise_ft": 8.5,
+        "projected_crest_ft": 15.55,
+        "score": 2.633
+      },
+      {
+        "event_id": "20150517_1831",
+        "snapshot_datetime": "2015-05-16 05:00:00+00:00",
+        "stage_ft": 7.17,
+        "h0_stage_ft": 7.17,
+        "r1_ft_per_hr": 0.27,
+        "r3_ft_per_hr": 0.148,
+        "r6_ft_per_hr": 0.118,
+        "max_r3_so_far_ft_per_hr": 0.148,
+        "max_r6_so_far_ft_per_hr": 0.118,
+        "momentum_r1_minus_r3": 0.122,
+        "elapsed_hr_since_rise_start": 0.0,
+        "observed_crest_ft": 18.3,
+        "analog_remaining_rise_ft": 11.14,
+        "projected_crest_ft": 18.2,
+        "score": 2.711
+      },
+      {
+        "event_id": "20210425_1587",
+        "snapshot_datetime": "2021-04-24 09:00:00+00:00",
+        "stage_ft": 7.8,
+        "h0_stage_ft": 7.8,
+        "r1_ft_per_hr": 0.293,
+        "r3_ft_per_hr": 0.109,
+        "r6_ft_per_hr": 0.05,
+        "max_r3_so_far_ft_per_hr": 0.109,
+        "max_r6_so_far_ft_per_hr": 0.05,
+        "momentum_r1_minus_r3": 0.183,
+        "elapsed_hr_since_rise_start": 0.0,
+        "observed_crest_ft": 15.86,
+        "analog_remaining_rise_ft": 8.07,
+        "projected_crest_ft": 15.12,
+        "score": 2.756
       }
     ]
   },
   "regression_guidance": {
     "enabled": false,
-    "reason": "hydrograph_state=WEAK_OR_UNCLEAR_RISE; regression disabled outside active rise",
+    "reason": "hydrograph_state=LOW_FLAT_FALLING; regression disabled outside active rise",
     "raw_regression_crest_ft": null,
     "attenuation_factor": null,
-    "projected_crest_ft": 7.37
+    "projected_crest_ft": 7.05
   },
   "v3_decision": {
-    "decision_crest_ft": 7.37,
-    "decision_method": "WEAK_OR_UNCLEAR_RISE_HYDROGRAPH_BASELINE",
-    "confidence": "MEDIUM",
-    "confidence_reason": "hydrograph_state=WEAK_OR_UNCLEAR_RISE; analog crest guidance suppressed because no active rise signal is present; decision held to current hydrograph/stage-floor baseline",
+    "decision_crest_ft": 7.05,
+    "decision_method": "LOW_FLAT_FALLING_HYDROGRAPH_BASELINE",
+    "confidence": "HIGH",
+    "confidence_reason": "hydrograph_state=LOW_FLAT_FALLING; analog crest guidance suppressed because no active rise signal is present; decision held to current hydrograph/stage-floor baseline",
     "v3_floor_remaining_ft": 0.0,
-    "v3_floor_crest_ft": 7.37,
-    "v3_floor_reason": "late-event weak 6-hr rise taper",
+    "v3_floor_crest_ft": 7.05,
+    "v3_floor_reason": "no stage-floor trigger",
     "v3_major_potential_flag": false,
     "v3_major_potential_reason": "no V3 major-potential trigger",
-    "hydrograph_state": "WEAK_OR_UNCLEAR_RISE",
+    "hydrograph_state": "LOW_FLAT_FALLING",
     "analog_guidance_suppressed": true,
     "near_crest_taper_remaining_cap_ft": null,
     "near_crest_taper_crest_cap_ft": null,
@@ -180,60 +180,60 @@
     "near_crest_taper_reason": "near-crest taper not eligible below 16 ft"
   },
   "headline": {
-    "decision_crest_ft": 7.37,
-    "most_likely_crest_ft": 16.31,
+    "decision_crest_ft": 7.05,
+    "most_likely_crest_ft": 17.07,
     "crest_category": "below flood stage",
-    "confidence": "MEDIUM",
-    "method": "WEAK_OR_UNCLEAR_RISE_HYDROGRAPH_BASELINE"
+    "confidence": "HIGH",
+    "method": "LOW_FLAT_FALLING_HYDROGRAPH_BASELINE"
   },
   "recent_hourly_stage": [
     {
-      "datetime_utc": "2026-12-07 17:00:00+00:00",
-      "stage_ft": 7.1
+      "datetime_utc": "2026-12-08 05:00:00+00:00",
+      "stage_ft": 7.35
     },
     {
-      "datetime_utc": "2026-12-07 18:00:00+00:00",
-      "stage_ft": 7.1
+      "datetime_utc": "2026-12-08 06:00:00+00:00",
+      "stage_ft": 7.33
     },
     {
-      "datetime_utc": "2026-12-07 19:00:00+00:00",
-      "stage_ft": 7.14
+      "datetime_utc": "2026-12-08 07:00:00+00:00",
+      "stage_ft": 7.3
     },
     {
-      "datetime_utc": "2026-12-07 20:00:00+00:00",
+      "datetime_utc": "2026-12-08 08:00:00+00:00",
+      "stage_ft": 7.28
+    },
+    {
+      "datetime_utc": "2026-12-08 09:00:00+00:00",
+      "stage_ft": 7.25
+    },
+    {
+      "datetime_utc": "2026-12-08 10:00:00+00:00",
+      "stage_ft": 7.22
+    },
+    {
+      "datetime_utc": "2026-12-08 11:00:00+00:00",
       "stage_ft": 7.19
     },
     {
-      "datetime_utc": "2026-12-07 21:00:00+00:00",
-      "stage_ft": 7.26
+      "datetime_utc": "2026-12-08 12:00:00+00:00",
+      "stage_ft": 7.16
     },
     {
-      "datetime_utc": "2026-12-07 22:00:00+00:00",
-      "stage_ft": 7.32
+      "datetime_utc": "2026-12-08 13:00:00+00:00",
+      "stage_ft": 7.13
     },
     {
-      "datetime_utc": "2026-12-07 23:00:00+00:00",
-      "stage_ft": 7.37
+      "datetime_utc": "2026-12-08 14:00:00+00:00",
+      "stage_ft": 7.1
     },
     {
-      "datetime_utc": "2026-12-08 00:00:00+00:00",
-      "stage_ft": 7.39
+      "datetime_utc": "2026-12-08 15:00:00+00:00",
+      "stage_ft": 7.08
     },
     {
-      "datetime_utc": "2026-12-08 01:00:00+00:00",
-      "stage_ft": 7.4
-    },
-    {
-      "datetime_utc": "2026-12-08 02:00:00+00:00",
-      "stage_ft": 7.41
-    },
-    {
-      "datetime_utc": "2026-12-08 03:00:00+00:00",
-      "stage_ft": 7.39
-    },
-    {
-      "datetime_utc": "2026-12-08 04:00:00+00:00",
-      "stage_ft": 7.37
+      "datetime_utc": "2026-12-08 16:00:00+00:00",
+      "stage_ft": 7.05
     }
   ],
   "notes": [
