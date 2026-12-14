@@ -1,2 +1,2 @@
 valid_time_utc,hydrograph_state,current_stage_ft,r1_ft_per_hr,r3_ft_per_hr,r6_ft_per_hr,max_r3_so_far_ft_per_hr,max_r6_so_far_ft_per_hr,momentum_r1_minus_r3,elapsed_hr_since_rise_start,most_likely_crest_ft,regression_projected_crest_ft,decision_crest_v3_ft,near_crest_taper_applied,near_crest_taper_cap_ft,confidence,decision_method
-2026-12-13T23:00:00+00:00,FALLING_OR_RECESSION,6.97,0.0,-0.01,-0.007,0.103,0.077,0.01,21.0,16.34,6.97,6.97,False,,HIGH,FALLING_OR_RECESSION_HYDROGRAPH_BASELINE
+2026-12-14T13:00:00+00:00,FALLING_OR_RECESSION,6.83,-0.01,-0.01,-0.008,0.103,0.077,0.0,35.0,15.74,6.83,6.83,False,,HIGH,FALLING_OR_RECESSION_HYDROGRAPH_BASELINE
