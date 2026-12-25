@@ -6,18 +6,18 @@
     "usgs_parameter": "00065"
   },
   "source": "USGS IV site=02492360 parameter=00065",
-  "valid_time_utc": "2026-12-24T22:00:00+00:00",
+  "valid_time_utc": "2026-12-25T02:00:00+00:00",
   "current_state": {
-    "valid_time_utc": "2026-12-24T22:00:00+00:00",
-    "current_stage_ft": 11.31,
-    "stage_ft": 11.31,
+    "valid_time_utc": "2026-12-25T02:00:00+00:00",
+    "current_stage_ft": 10.56,
+    "stage_ft": 10.56,
     "h0_stage_ft": 6.04,
-    "rise_so_far_ft": 5.27,
-    "elapsed_hr_since_rise_start": 42.0,
-    "r1_ft_per_hr": -0.19,
+    "rise_so_far_ft": 4.52,
+    "elapsed_hr_since_rise_start": 46.0,
+    "r1_ft_per_hr": -0.18,
     "r3_ft_per_hr": -0.187,
-    "r6_ft_per_hr": -0.172,
-    "momentum_r1_minus_r3": -0.003,
+    "r6_ft_per_hr": -0.187,
+    "momentum_r1_minus_r3": 0.007,
     "max_r1_so_far_ft_per_hr": 0.73,
     "max_r3_so_far_ft_per_hr": 0.677,
     "max_r6_so_far_ft_per_hr": 0.537,
@@ -26,47 +26,47 @@
     "rise_start_time_utc": "2026-12-23T04:00:00+00:00"
   },
   "analog_forecast": {
-    "most_likely_crest_ft": 17.48,
-    "analog_min_ft": 13.61,
-    "analog_max_ft": 22.98,
-    "median_top_analog_ft": 16.31,
-    "p75_top_analog_ft": 18.06,
-    "p90_top_analog_ft": 20.33,
+    "most_likely_crest_ft": 17.32,
+    "analog_min_ft": 14.36,
+    "analog_max_ft": 22.58,
+    "median_top_analog_ft": 17.16,
+    "p75_top_analog_ft": 17.99,
+    "p90_top_analog_ft": 19.91,
     "num_analogs": 7,
     "top_analogs": [
       {
         "event_id": "20221127_1539",
-        "snapshot_datetime": "2022-11-26 16:00:00+00:00",
-        "stage_ft": 11.32,
+        "snapshot_datetime": "2022-11-26 20:00:00+00:00",
+        "stage_ft": 10.64,
         "h0_stage_ft": 6.41,
-        "r1_ft_per_hr": -0.21,
-        "r3_ft_per_hr": -0.214,
-        "r6_ft_per_hr": -0.218,
+        "r1_ft_per_hr": -0.143,
+        "r3_ft_per_hr": -0.165,
+        "r6_ft_per_hr": -0.185,
         "max_r3_so_far_ft_per_hr": 0.0,
         "max_r6_so_far_ft_per_hr": 0.0,
-        "momentum_r1_minus_r3": 0.004,
-        "elapsed_hr_since_rise_start": 36.0,
+        "momentum_r1_minus_r3": 0.022,
+        "elapsed_hr_since_rise_start": 40.0,
         "observed_crest_ft": 15.38,
-        "analog_remaining_rise_ft": 4.07,
-        "projected_crest_ft": 15.38,
-        "score": 4.621
+        "analog_remaining_rise_ft": 4.75,
+        "projected_crest_ft": 15.31,
+        "score": 4.402
       },
       {
         "event_id": "20190512_2297",
-        "snapshot_datetime": "2019-05-11 02:00:00+00:00",
-        "stage_ft": 11.3,
+        "snapshot_datetime": "2019-05-11 04:00:00+00:00",
+        "stage_ft": 10.95,
         "h0_stage_ft": 6.54,
-        "r1_ft_per_hr": -0.178,
-        "r3_ft_per_hr": -0.177,
-        "r6_ft_per_hr": -0.163,
+        "r1_ft_per_hr": -0.165,
+        "r3_ft_per_hr": -0.175,
+        "r6_ft_per_hr": -0.171,
         "max_r3_so_far_ft_per_hr": 0.0,
         "max_r6_so_far_ft_per_hr": 0.0,
-        "momentum_r1_minus_r3": -0.001,
-        "elapsed_hr_since_rise_start": 28.0,
+        "momentum_r1_minus_r3": 0.01,
+        "elapsed_hr_since_rise_start": 30.0,
         "observed_crest_ft": 22.95,
-        "analog_remaining_rise_ft": 11.67,
-        "projected_crest_ft": 22.98,
-        "score": 5.179
+        "analog_remaining_rise_ft": 12.02,
+        "projected_crest_ft": 22.58,
+        "score": 5.384
       },
       {
         "event_id": "20210512_1527",
@@ -82,76 +82,76 @@
         "elapsed_hr_since_rise_start": 24.0,
         "observed_crest_ft": 15.26,
         "analog_remaining_rise_ft": 3.84,
-        "projected_crest_ft": 15.15,
-        "score": 6.413
-      },
-      {
-        "event_id": "20210410_1948",
-        "snapshot_datetime": "2021-04-09 05:00:00+00:00",
-        "stage_ft": 12.23,
-        "h0_stage_ft": 7.56,
-        "r1_ft_per_hr": -0.277,
-        "r3_ft_per_hr": -0.238,
-        "r6_ft_per_hr": -0.151,
-        "max_r3_so_far_ft_per_hr": 0.0,
-        "max_r6_so_far_ft_per_hr": 0.0,
-        "momentum_r1_minus_r3": -0.039,
-        "elapsed_hr_since_rise_start": 19.0,
-        "observed_crest_ft": 19.46,
-        "analog_remaining_rise_ft": 7.25,
-        "projected_crest_ft": 18.56,
-        "score": 7.105
+        "projected_crest_ft": 14.4,
+        "score": 6.762
       },
       {
         "event_id": "20130225_1748",
-        "snapshot_datetime": "2013-02-24 17:00:00+00:00",
-        "stage_ft": 11.23,
+        "snapshot_datetime": "2013-02-24 22:00:00+00:00",
+        "stage_ft": 10.19,
         "h0_stage_ft": 8.88,
-        "r1_ft_per_hr": -0.235,
-        "r3_ft_per_hr": -0.252,
-        "r6_ft_per_hr": -0.269,
+        "r1_ft_per_hr": -0.162,
+        "r3_ft_per_hr": -0.189,
+        "r6_ft_per_hr": -0.214,
         "max_r3_so_far_ft_per_hr": 0.0,
         "max_r6_so_far_ft_per_hr": 0.0,
-        "momentum_r1_minus_r3": 0.017,
-        "elapsed_hr_since_rise_start": 33.0,
+        "momentum_r1_minus_r3": 0.027,
+        "elapsed_hr_since_rise_start": 38.0,
         "observed_crest_ft": 17.48,
-        "analog_remaining_rise_ft": 6.25,
-        "projected_crest_ft": 17.55,
-        "score": 7.273
+        "analog_remaining_rise_ft": 7.29,
+        "projected_crest_ft": 17.86,
+        "score": 6.996
       },
       {
-        "event_id": "20150517_1831",
-        "snapshot_datetime": "2015-05-16 23:00:00+00:00",
-        "stage_ft": 13.3,
-        "h0_stage_ft": 7.17,
-        "r1_ft_per_hr": -0.107,
-        "r3_ft_per_hr": -0.115,
-        "r6_ft_per_hr": -0.075,
+        "event_id": "20210410_1948",
+        "snapshot_datetime": "2021-04-09 06:00:00+00:00",
+        "stage_ft": 11.91,
+        "h0_stage_ft": 7.56,
+        "r1_ft_per_hr": -0.317,
+        "r3_ft_per_hr": -0.282,
+        "r6_ft_per_hr": -0.203,
         "max_r3_so_far_ft_per_hr": 0.0,
         "max_r6_so_far_ft_per_hr": 0.0,
-        "momentum_r1_minus_r3": 0.008,
-        "elapsed_hr_since_rise_start": 18.0,
-        "observed_crest_ft": 18.3,
-        "analog_remaining_rise_ft": 5.0,
-        "projected_crest_ft": 16.31,
-        "score": 8.365
+        "momentum_r1_minus_r3": -0.036,
+        "elapsed_hr_since_rise_start": 20.0,
+        "observed_crest_ft": 19.46,
+        "analog_remaining_rise_ft": 7.57,
+        "projected_crest_ft": 18.13,
+        "score": 7.571
       },
       {
-        "event_id": "20200104_1598",
-        "snapshot_datetime": "2020-01-03 16:00:00+00:00",
-        "stage_ft": 13.68,
-        "h0_stage_ft": 6.88,
-        "r1_ft_per_hr": -0.038,
-        "r3_ft_per_hr": -0.055,
-        "r6_ft_per_hr": -0.062,
+        "event_id": "20210721_1623",
+        "snapshot_datetime": "2021-07-19 12:00:00+00:00",
+        "stage_ft": 9.63,
+        "h0_stage_ft": 8.21,
+        "r1_ft_per_hr": -0.202,
+        "r3_ft_per_hr": -0.18,
+        "r6_ft_per_hr": -0.139,
         "max_r3_so_far_ft_per_hr": 0.0,
         "max_r6_so_far_ft_per_hr": 0.0,
-        "momentum_r1_minus_r3": 0.017,
-        "elapsed_hr_since_rise_start": 28.0,
-        "observed_crest_ft": 15.97,
-        "analog_remaining_rise_ft": 2.3,
-        "projected_crest_ft": 13.61,
-        "score": 8.44
+        "momentum_r1_minus_r3": -0.022,
+        "elapsed_hr_since_rise_start": 29.0,
+        "observed_crest_ft": 16.21,
+        "analog_remaining_rise_ft": 6.6,
+        "projected_crest_ft": 17.16,
+        "score": 8.126
+      },
+      {
+        "event_id": "20210425_1587",
+        "snapshot_datetime": "2021-04-24 21:00:00+00:00",
+        "stage_ft": 12.07,
+        "h0_stage_ft": 7.8,
+        "r1_ft_per_hr": -0.03,
+        "r3_ft_per_hr": -0.089,
+        "r6_ft_per_hr": -0.058,
+        "max_r3_so_far_ft_per_hr": 0.0,
+        "max_r6_so_far_ft_per_hr": 0.0,
+        "momentum_r1_minus_r3": 0.059,
+        "elapsed_hr_since_rise_start": 12.0,
+        "observed_crest_ft": 15.86,
+        "analog_remaining_rise_ft": 3.8,
+        "projected_crest_ft": 14.36,
+        "score": 8.895
       }
     ]
   },
@@ -160,15 +160,15 @@
     "reason": "hydrograph_state=FALLING_OR_RECESSION; regression disabled outside active rise",
     "raw_regression_crest_ft": null,
     "attenuation_factor": null,
-    "projected_crest_ft": 11.31
+    "projected_crest_ft": 10.56
   },
   "v3_decision": {
-    "decision_crest_ft": 11.31,
+    "decision_crest_ft": 10.56,
     "decision_method": "FALLING_OR_RECESSION_HYDROGRAPH_BASELINE",
     "confidence": "HIGH",
     "confidence_reason": "hydrograph_state=FALLING_OR_RECESSION; analog crest guidance suppressed because no active rise signal is present; decision held to current hydrograph/stage-floor baseline",
     "v3_floor_remaining_ft": 0.0,
-    "v3_floor_crest_ft": 11.31,
+    "v3_floor_crest_ft": 10.56,
     "v3_floor_reason": "hydrograph has likely rolled over",
     "v3_major_potential_flag": false,
     "v3_major_potential_reason": "no V3 major-potential trigger",
@@ -180,29 +180,13 @@
     "near_crest_taper_reason": "near-crest taper not eligible below 16 ft"
   },
   "headline": {
-    "decision_crest_ft": 11.31,
-    "most_likely_crest_ft": 17.48,
+    "decision_crest_ft": 10.56,
+    "most_likely_crest_ft": 17.32,
     "crest_category": "below flood stage",
     "confidence": "HIGH",
     "method": "FALLING_OR_RECESSION_HYDROGRAPH_BASELINE"
   },
   "recent_hourly_stage": [
-    {
-      "datetime_utc": "2026-12-24 11:00:00+00:00",
-      "stage_ft": 12.79
-    },
-    {
-      "datetime_utc": "2026-12-24 12:00:00+00:00",
-      "stage_ft": 12.74
-    },
-    {
-      "datetime_utc": "2026-12-24 13:00:00+00:00",
-      "stage_ft": 12.67
-    },
-    {
-      "datetime_utc": "2026-12-24 14:00:00+00:00",
-      "stage_ft": 12.57
-    },
     {
       "datetime_utc": "2026-12-24 15:00:00+00:00",
       "stage_ft": 12.47
@@ -234,6 +218,22 @@
     {
       "datetime_utc": "2026-12-24 22:00:00+00:00",
       "stage_ft": 11.31
+    },
+    {
+      "datetime_utc": "2026-12-24 23:00:00+00:00",
+      "stage_ft": 11.12
+    },
+    {
+      "datetime_utc": "2026-12-25 00:00:00+00:00",
+      "stage_ft": 10.92
+    },
+    {
+      "datetime_utc": "2026-12-25 01:00:00+00:00",
+      "stage_ft": 10.74
+    },
+    {
+      "datetime_utc": "2026-12-25 02:00:00+00:00",
+      "stage_ft": 10.56
     }
   ],
   "notes": [
